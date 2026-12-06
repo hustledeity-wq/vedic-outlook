@@ -1,0 +1,1205 @@
+{
+"days": [
+{
+"date": "2026-12-02",
+"yoga": 1,
+"yogaName": "Vishkambha",
+"karana": "Taitila",
+"sankranti": false,
+"sunSign": 7,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": false,
+"fromSun": 16.3
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 41.3
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 97.5
+},
+"Jupiter": {
+"retro": false,
+"combust": false,
+"fromSun": 103.0
+},
+"Saturn": {
+"retro": true,
+"combust": false,
+"fromSun": 118.2
+}
+}
+},
+{
+"date": "2026-12-03",
+"yoga": 2,
+"yogaName": "Priti",
+"karana": "Vanija",
+"sankranti": false,
+"sunSign": 7,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": false,
+"fromSun": 15.8
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 41.7
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 98.2
+},
+"Jupiter": {
+"retro": false,
+"combust": false,
+"fromSun": 104.0
+},
+"Saturn": {
+"retro": true,
+"combust": false,
+"fromSun": 117.1
+}
+}
+},
+{
+"date": "2026-12-04",
+"yoga": 3,
+"yogaName": "Ayushman",
+"karana": "Bava",
+"sankranti": false,
+"sunSign": 7,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": false,
+"fromSun": 15.4
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 42.1
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 98.8
+},
+"Jupiter": {
+"retro": false,
+"combust": false,
+"fromSun": 105.0
+},
+"Saturn": {
+"retro": true,
+"combust": false,
+"fromSun": 116.1
+}
+}
+},
+{
+"date": "2026-12-05",
+"yoga": 4,
+"yogaName": "Saubhagya",
+"karana": "Kaulava",
+"sankranti": false,
+"sunSign": 7,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": false,
+"fromSun": 14.9
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 42.4
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 99.5
+},
+"Jupiter": {
+"retro": false,
+"combust": false,
+"fromSun": 106.0
+},
+"Saturn": {
+"retro": true,
+"combust": false,
+"fromSun": 115.1
+}
+}
+},
+{
+"date": "2026-12-06",
+"yoga": 5,
+"yogaName": "Shobhana",
+"karana": "Gara",
+"sankranti": false,
+"sunSign": 7,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": false,
+"fromSun": 14.4
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 42.8
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 100.2
+},
+"Jupiter": {
+"retro": false,
+"combust": false,
+"fromSun": 107.0
+},
+"Saturn": {
+"retro": true,
+"combust": false,
+"fromSun": 114.1
+}
+}
+},
+{
+"date": "2026-12-07",
+"yoga": 6,
+"yogaName": "Atiganda",
+"karana": "Vishti",
+"sankranti": false,
+"sunSign": 7,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 13.9
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 43.1
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 100.9
+},
+"Jupiter": {
+"retro": false,
+"combust": false,
+"fromSun": 108.0
+},
+"Saturn": {
+"retro": true,
+"combust": false,
+"fromSun": 113.0
+}
+}
+},
+{
+"date": "2026-12-08",
+"yoga": 7,
+"yogaName": "Sukarma",
+"karana": "Chatushpada",
+"sankranti": false,
+"sunSign": 7,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 13.4
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 43.4
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 101.5
+},
+"Jupiter": {
+"retro": false,
+"combust": false,
+"fromSun": 109.0
+},
+"Saturn": {
+"retro": true,
+"combust": false,
+"fromSun": 112.0
+}
+}
+},
+{
+"date": "2026-12-09",
+"yoga": 8,
+"yogaName": "Dhriti",
+"karana": "Kimstughna",
+"sankranti": false,
+"sunSign": 7,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 12.9
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 43.7
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 102.2
+},
+"Jupiter": {
+"retro": false,
+"combust": false,
+"fromSun": 110.0
+},
+"Saturn": {
+"retro": true,
+"combust": false,
+"fromSun": 111.0
+}
+}
+},
+{
+"date": "2026-12-10",
+"yoga": 9,
+"yogaName": "Shula",
+"karana": "Bava",
+"sankranti": false,
+"sunSign": 7,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 12.4
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 44.0
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 102.9
+},
+"Jupiter": {
+"retro": false,
+"combust": false,
+"fromSun": 111.0
+},
+"Saturn": {
+"retro": true,
+"combust": false,
+"fromSun": 110.0
+}
+}
+},
+{
+"date": "2026-12-11",
+"yoga": 10,
+"yogaName": "Ganda",
+"karana": "Kaulava",
+"sankranti": false,
+"sunSign": 7,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 11.8
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 44.3
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 103.6
+},
+"Jupiter": {
+"retro": false,
+"combust": false,
+"fromSun": 112.0
+},
+"Saturn": {
+"retro": false,
+"combust": false,
+"fromSun": 108.9
+}
+}
+},
+{
+"date": "2026-12-12",
+"yoga": 11,
+"yogaName": "Vriddhi",
+"karana": "Gara",
+"sankranti": false,
+"sunSign": 7,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 11.3
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 44.5
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 104.4
+},
+"Jupiter": {
+"retro": false,
+"combust": false,
+"fromSun": 113.0
+},
+"Saturn": {
+"retro": false,
+"combust": false,
+"fromSun": 107.9
+}
+}
+},
+{
+"date": "2026-12-13",
+"yoga": 12,
+"yogaName": "Dhruva",
+"karana": "Vishti",
+"sankranti": false,
+"sunSign": 7,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 10.8
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 44.8
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 105.1
+},
+"Jupiter": {
+"retro": true,
+"combust": false,
+"fromSun": 114.0
+},
+"Saturn": {
+"retro": false,
+"combust": false,
+"fromSun": 106.9
+}
+}
+},
+{
+"date": "2026-12-14",
+"yoga": 13,
+"yogaName": "Vyaghata",
+"karana": "Balava",
+"sankranti": false,
+"sunSign": 7,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 10.3
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 45.0
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 105.8
+},
+"Jupiter": {
+"retro": true,
+"combust": false,
+"fromSun": 115.0
+},
+"Saturn": {
+"retro": false,
+"combust": false,
+"fromSun": 105.9
+}
+}
+},
+{
+"date": "2026-12-15",
+"yoga": 14,
+"yogaName": "Harshana",
+"karana": "Kaulava",
+"sankranti": false,
+"sunSign": 7,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 9.8
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 45.2
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 106.6
+},
+"Jupiter": {
+"retro": true,
+"combust": false,
+"fromSun": 116.0
+},
+"Saturn": {
+"retro": false,
+"combust": false,
+"fromSun": 104.9
+}
+}
+},
+{
+"date": "2026-12-16",
+"yoga": 15,
+"yogaName": "Vajra",
+"karana": "Gara",
+"sankranti": true,
+"sunSign": 7,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 9.2
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 45.4
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 107.3
+},
+"Jupiter": {
+"retro": true,
+"combust": false,
+"fromSun": 117.1
+},
+"Saturn": {
+"retro": false,
+"combust": false,
+"fromSun": 103.9
+}
+}
+},
+{
+"date": "2026-12-17",
+"yoga": 16,
+"yogaName": "Siddhi",
+"karana": "Vishti",
+"sankranti": false,
+"sunSign": 8,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 8.7
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 45.5
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 108.1
+},
+"Jupiter": {
+"retro": true,
+"combust": false,
+"fromSun": 118.1
+},
+"Saturn": {
+"retro": false,
+"combust": false,
+"fromSun": 102.9
+}
+}
+},
+{
+"date": "2026-12-18",
+"yoga": 17,
+"yogaName": "Vyatipata",
+"karana": "Balava",
+"sankranti": false,
+"sunSign": 8,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 8.2
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 45.7
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 108.8
+},
+"Jupiter": {
+"retro": true,
+"combust": false,
+"fromSun": 119.1
+},
+"Saturn": {
+"retro": false,
+"combust": false,
+"fromSun": 101.9
+}
+}
+},
+{
+"date": "2026-12-19",
+"yoga": 18,
+"yogaName": "Variyana",
+"karana": "Taitila",
+"sankranti": false,
+"sunSign": 8,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 7.6
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 45.8
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 109.6
+},
+"Jupiter": {
+"retro": true,
+"combust": false,
+"fromSun": 120.2
+},
+"Saturn": {
+"retro": false,
+"combust": false,
+"fromSun": 100.9
+}
+}
+},
+{
+"date": "2026-12-20",
+"yoga": 19,
+"yogaName": "Parigha",
+"karana": "Vanija",
+"sankranti": false,
+"sunSign": 8,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 7.1
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 46.0
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 110.4
+},
+"Jupiter": {
+"retro": true,
+"combust": false,
+"fromSun": 121.2
+},
+"Saturn": {
+"retro": false,
+"combust": false,
+"fromSun": 99.9
+}
+}
+},
+{
+"date": "2026-12-21",
+"yoga": 21,
+"yogaName": "Siddha",
+"karana": "Bava",
+"sankranti": false,
+"sunSign": 8,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 6.6
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 46.1
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 111.2
+},
+"Jupiter": {
+"retro": true,
+"combust": false,
+"fromSun": 122.2
+},
+"Saturn": {
+"retro": false,
+"combust": false,
+"fromSun": 98.9
+}
+}
+},
+{
+"date": "2026-12-22",
+"yoga": 22,
+"yogaName": "Sadhya",
+"karana": "Taitila",
+"sankranti": false,
+"sunSign": 8,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 6.0
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 46.2
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 112.0
+},
+"Jupiter": {
+"retro": true,
+"combust": false,
+"fromSun": 123.3
+},
+"Saturn": {
+"retro": false,
+"combust": false,
+"fromSun": 97.9
+}
+}
+},
+{
+"date": "2026-12-23",
+"yoga": 23,
+"yogaName": "Shubha",
+"karana": "Vanija",
+"sankranti": false,
+"sunSign": 8,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 5.5
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 46.3
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 112.8
+},
+"Jupiter": {
+"retro": true,
+"combust": false,
+"fromSun": 124.3
+},
+"Saturn": {
+"retro": false,
+"combust": false,
+"fromSun": 96.9
+}
+}
+},
+{
+"date": "2026-12-24",
+"yoga": 24,
+"yogaName": "Shukla",
+"karana": "Bava",
+"sankranti": false,
+"sunSign": 8,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 4.9
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 46.4
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 113.6
+},
+"Jupiter": {
+"retro": true,
+"combust": false,
+"fromSun": 125.4
+},
+"Saturn": {
+"retro": false,
+"combust": false,
+"fromSun": 95.9
+}
+}
+},
+{
+"date": "2026-12-25",
+"yoga": 25,
+"yogaName": "Brahma",
+"karana": "Taitila",
+"sankranti": false,
+"sunSign": 8,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 4.4
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 46.5
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 114.4
+},
+"Jupiter": {
+"retro": true,
+"combust": false,
+"fromSun": 126.4
+},
+"Saturn": {
+"retro": false,
+"combust": false,
+"fromSun": 94.9
+}
+}
+},
+{
+"date": "2026-12-26",
+"yoga": 27,
+"yogaName": "Vaidhriti",
+"karana": "Vanija",
+"sankranti": false,
+"sunSign": 8,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 3.8
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 46.6
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 115.3
+},
+"Jupiter": {
+"retro": true,
+"combust": false,
+"fromSun": 127.5
+},
+"Saturn": {
+"retro": false,
+"combust": false,
+"fromSun": 93.9
+}
+}
+},
+{
+"date": "2026-12-27",
+"yoga": 1,
+"yogaName": "Vishkambha",
+"karana": "Balava",
+"sankranti": false,
+"sunSign": 8,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 3.3
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 46.6
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 116.1
+},
+"Jupiter": {
+"retro": true,
+"combust": false,
+"fromSun": 128.6
+},
+"Saturn": {
+"retro": false,
+"combust": false,
+"fromSun": 92.9
+}
+}
+},
+{
+"date": "2026-12-28",
+"yoga": 2,
+"yogaName": "Priti",
+"karana": "Taitila",
+"sankranti": false,
+"sunSign": 8,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 2.7
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 46.7
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 117.0
+},
+"Jupiter": {
+"retro": true,
+"combust": false,
+"fromSun": 129.6
+},
+"Saturn": {
+"retro": false,
+"combust": false,
+"fromSun": 91.9
+}
+}
+},
+{
+"date": "2026-12-29",
+"yoga": 3,
+"yogaName": "Ayushman",
+"karana": "Vanija",
+"sankranti": false,
+"sunSign": 8,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 2.1
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 46.7
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 117.8
+},
+"Jupiter": {
+"retro": true,
+"combust": false,
+"fromSun": 130.7
+},
+"Saturn": {
+"retro": false,
+"combust": false,
+"fromSun": 90.9
+}
+}
+},
+{
+"date": "2026-12-30",
+"yoga": 4,
+"yogaName": "Saubhagya",
+"karana": "Bava",
+"sankranti": false,
+"sunSign": 8,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 1.5
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 46.8
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 118.7
+},
+"Jupiter": {
+"retro": true,
+"combust": false,
+"fromSun": 131.8
+},
+"Saturn": {
+"retro": false,
+"combust": false,
+"fromSun": 89.9
+}
+}
+},
+{
+"date": "2026-12-31",
+"yoga": 5,
+"yogaName": "Shobhana",
+"karana": "Kaulava",
+"sankranti": false,
+"sunSign": 8,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 1.0
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 46.8
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 119.6
+},
+"Jupiter": {
+"retro": true,
+"combust": false,
+"fromSun": 132.9
+},
+"Saturn": {
+"retro": false,
+"combust": false,
+"fromSun": 88.9
+}
+}
+},
+{
+"date": "2027-01-01",
+"yoga": 6,
+"yogaName": "Atiganda",
+"karana": "Gara",
+"sankranti": false,
+"sunSign": 8,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 0.4
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 46.8
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 120.5
+},
+"Jupiter": {
+"retro": true,
+"combust": false,
+"fromSun": 133.9
+},
+"Saturn": {
+"retro": false,
+"combust": false,
+"fromSun": 88.0
+}
+}
+},
+{
+"date": "2027-01-02",
+"yoga": 7,
+"yogaName": "Sukarma",
+"karana": "Vishti",
+"sankranti": false,
+"sunSign": 8,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 0.2
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 46.8
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 121.4
+},
+"Jupiter": {
+"retro": true,
+"combust": false,
+"fromSun": 135.0
+},
+"Saturn": {
+"retro": false,
+"combust": false,
+"fromSun": 87.0
+}
+}
+},
+{
+"date": "2027-01-03",
+"yoga": 8,
+"yogaName": "Dhriti",
+"karana": "Balava",
+"sankranti": false,
+"sunSign": 8,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 0.8
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 46.9
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 122.3
+},
+"Jupiter": {
+"retro": true,
+"combust": false,
+"fromSun": 136.1
+},
+"Saturn": {
+"retro": false,
+"combust": false,
+"fromSun": 86.0
+}
+}
+},
+{
+"date": "2027-01-04",
+"yoga": 9,
+"yogaName": "Shula",
+"karana": "Taitila",
+"sankranti": false,
+"sunSign": 8,
+"planets": {
+"Mercury": {
+"retro": false,
+"combust": true,
+"fromSun": 1.4
+},
+"Venus": {
+"retro": false,
+"combust": false,
+"fromSun": 46.9
+},
+"Mars": {
+"retro": false,
+"combust": false,
+"fromSun": 123.3
+},
+"Jupiter": {
+"retro": true,
+"combust": false,
+"fromSun": 137.2
+},
+"Saturn": {
+"retro": false,
+"combust": false,
+"fromSun": 85.0
+}
+}
+}
+],
+"eclipses": [],
+"next_solar": [
+2027,
+2,
+6
+],
+"next_lunar": [
+2027,
+2,
+20
+]
+}

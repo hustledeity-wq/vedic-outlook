@@ -1,0 +1,329 @@
+{
+ "note": "Activity windows for 7 Dec 2026 - 4 Jan 2027 as shown by the design concept. Computed twice (JavaScript concept and check_activities.py) and identical for all 12 signs x 5 activities.",
+ "windows": {
+  "Aries": [
+   {
+    "activity": "Travel",
+    "shown": "No clear day",
+    "why": "Main blockers: Mercury combust (too close to the Sun) all month (Kalaprakasika XXIX, p. 139); unsuitable weekdays on 17 of 29 days (Kalaprakasika XXIX, p. 140)."
+   },
+   {
+    "activity": "Move into a new home",
+    "shown": "Fri 25 Dec · Wed 30 Dec",
+    "why": "Punarvasu star (best) · dark Ditiya · Friday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXVI, p. 131."
+   },
+   {
+    "activity": "Start building a house",
+    "shown": "Sat 12 Dec · Fri 25 Dec",
+    "why": "Uttara Ashadha star (best) · bright Tritiya · Saturday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXV, p. 120."
+   },
+   {
+    "activity": "Buy land or property",
+    "shown": "Sat 12 Dec · Wed 30 Dec",
+    "why": "Uttara Ashadha star (best) · bright Tritiya · Saturday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXI, p. 112."
+   },
+   {
+    "activity": "Buy a vehicle (modern reading)",
+    "shown": "Fri 25 Dec · Thu 31 Dec",
+    "why": "Punarvasu star (best) · dark Ditiya · Friday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXVII, p. 136."
+   }
+  ],
+  "Taurus": [
+   {
+    "activity": "Travel",
+    "shown": "No clear day",
+    "why": "Main blockers: Mercury combust (too close to the Sun) all month (Kalaprakasika XXIX, p. 139); unsuitable weekdays on 17 of 29 days (Kalaprakasika XXIX, p. 140)."
+   },
+   {
+    "activity": "Move into a new home",
+    "shown": "Fri 25 Dec · Wed 30 Dec",
+    "why": "Punarvasu star (best) · dark Ditiya · Friday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXVI, p. 131."
+   },
+   {
+    "activity": "Start building a house",
+    "shown": "Fri 25 Dec · Wed 30 Dec",
+    "why": "Punarvasu star (best) · dark Ditiya · Friday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXV, p. 120."
+   },
+   {
+    "activity": "Buy land or property",
+    "shown": "Wed 30 Dec · Fri 25 Dec",
+    "why": "Uttara Phalguni star (best) · dark Saptami · Wednesday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXI, p. 112."
+   },
+   {
+    "activity": "Buy a vehicle (modern reading)",
+    "shown": "Fri 25 Dec · Thu 31 Dec",
+    "why": "Punarvasu star (best) · dark Ditiya · Friday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXVII, p. 136."
+   }
+  ],
+  "Gemini": [
+   {
+    "activity": "Travel",
+    "shown": "No clear day",
+    "why": "Main blockers: Mercury combust (too close to the Sun) all month (Kalaprakasika XXIX, p. 139); unsuitable weekdays on 17 of 29 days (Kalaprakasika XXIX, p. 140)."
+   },
+   {
+    "activity": "Move into a new home",
+    "shown": "Fri 25 Dec · Wed 30 Dec",
+    "why": "Punarvasu star (best) · dark Ditiya · Friday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXVI, p. 131."
+   },
+   {
+    "activity": "Start building a house",
+    "shown": "Sat 12 Dec · Fri 25 Dec",
+    "why": "Uttara Ashadha star (best) · bright Tritiya · Saturday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXV, p. 120."
+   },
+   {
+    "activity": "Buy land or property",
+    "shown": "Sat 12 Dec · Wed 30 Dec",
+    "why": "Uttara Ashadha star (best) · bright Tritiya · Saturday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXI, p. 112."
+   },
+   {
+    "activity": "Buy a vehicle (modern reading)",
+    "shown": "Fri 25 Dec · Thu 31 Dec",
+    "why": "Punarvasu star (best) · dark Ditiya · Friday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXVII, p. 136."
+   }
+  ],
+  "Cancer": [
+   {
+    "activity": "Travel",
+    "shown": "No clear day",
+    "why": "Main blockers: Mercury combust (too close to the Sun) all month (Kalaprakasika XXIX, p. 139); unsuitable weekdays on 17 of 29 days (Kalaprakasika XXIX, p. 140)."
+   },
+   {
+    "activity": "Move into a new home",
+    "shown": "Sat 12 Dec",
+    "why": "Uttara Ashadha star (best) · bright Tritiya · Saturday · Moon favourable for you. Kalaprakasika XXVI, p. 131."
+   },
+   {
+    "activity": "Start building a house",
+    "shown": "Sat 12 Dec",
+    "why": "Uttara Ashadha star (best) · bright Tritiya · Saturday · Moon favourable for you. Kalaprakasika XXV, p. 120."
+   },
+   {
+    "activity": "Buy land or property",
+    "shown": "Sat 12 Dec",
+    "why": "Uttara Ashadha star (best) · bright Tritiya · Saturday · Moon favourable for you. Kalaprakasika XXI, p. 112."
+   },
+   {
+    "activity": "Buy a vehicle (modern reading)",
+    "shown": "Fri 25 Dec · Thu 31 Dec",
+    "why": "Punarvasu star (best) · dark Ditiya · Friday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXVII, p. 136."
+   }
+  ],
+  "Leo": [
+   {
+    "activity": "Travel",
+    "shown": "No clear day",
+    "why": "Main blockers: Mercury combust (too close to the Sun) all month (Kalaprakasika XXIX, p. 139); unsuitable weekdays on 17 of 29 days (Kalaprakasika XXIX, p. 140)."
+   },
+   {
+    "activity": "Move into a new home",
+    "shown": "Fri 25 Dec · Wed 30 Dec",
+    "why": "Punarvasu star (best) · dark Ditiya · Friday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXVI, p. 131."
+   },
+   {
+    "activity": "Start building a house",
+    "shown": "Sat 12 Dec · Fri 25 Dec",
+    "why": "Uttara Ashadha star (best) · bright Tritiya · Saturday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXV, p. 120."
+   },
+   {
+    "activity": "Buy land or property",
+    "shown": "Sat 12 Dec · Wed 30 Dec",
+    "why": "Uttara Ashadha star (best) · bright Tritiya · Saturday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXI, p. 112."
+   },
+   {
+    "activity": "Buy a vehicle (modern reading)",
+    "shown": "Fri 25 Dec · Thu 31 Dec",
+    "why": "Punarvasu star (best) · dark Ditiya · Friday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXVII, p. 136."
+   }
+  ],
+  "Virgo": [
+   {
+    "activity": "Travel",
+    "shown": "No clear day",
+    "why": "Main blockers: Mercury combust (too close to the Sun) all month (Kalaprakasika XXIX, p. 139); unsuitable weekdays on 17 of 29 days (Kalaprakasika XXIX, p. 140)."
+   },
+   {
+    "activity": "Move into a new home",
+    "shown": "Fri 25 Dec · Wed 30 Dec",
+    "why": "Punarvasu star (best) · dark Ditiya · Friday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXVI, p. 131."
+   },
+   {
+    "activity": "Start building a house",
+    "shown": "Sat 12 Dec · Fri 25 Dec",
+    "why": "Uttara Ashadha star (best) · bright Tritiya · Saturday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXV, p. 120."
+   },
+   {
+    "activity": "Buy land or property",
+    "shown": "Sat 12 Dec · Wed 30 Dec",
+    "why": "Uttara Ashadha star (best) · bright Tritiya · Saturday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXI, p. 112."
+   },
+   {
+    "activity": "Buy a vehicle (modern reading)",
+    "shown": "Fri 25 Dec · Thu 31 Dec",
+    "why": "Punarvasu star (best) · dark Ditiya · Friday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXVII, p. 136."
+   }
+  ],
+  "Libra": [
+   {
+    "activity": "Travel",
+    "shown": "No clear day",
+    "why": "Main blockers: Mercury combust (too close to the Sun) all month (Kalaprakasika XXIX, p. 139); unsuitable weekdays on 17 of 29 days (Kalaprakasika XXIX, p. 140)."
+   },
+   {
+    "activity": "Move into a new home",
+    "shown": "Sat 12 Dec",
+    "why": "Uttara Ashadha star (best) · bright Tritiya · Saturday · Moon favourable for you. Kalaprakasika XXVI, p. 131."
+   },
+   {
+    "activity": "Start building a house",
+    "shown": "Sat 12 Dec",
+    "why": "Uttara Ashadha star (best) · bright Tritiya · Saturday · Moon favourable for you. Kalaprakasika XXV, p. 120."
+   },
+   {
+    "activity": "Buy land or property",
+    "shown": "Sat 12 Dec",
+    "why": "Uttara Ashadha star (best) · bright Tritiya · Saturday · Moon favourable for you. Kalaprakasika XXI, p. 112."
+   },
+   {
+    "activity": "Buy a vehicle (modern reading)",
+    "shown": "Fri 25 Dec · Thu 31 Dec",
+    "why": "Punarvasu star (best) · dark Ditiya · Friday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXVII, p. 136."
+   }
+  ],
+  "Scorpio": [
+   {
+    "activity": "Travel",
+    "shown": "No clear day",
+    "why": "Main blockers: Mercury combust (too close to the Sun) all month (Kalaprakasika XXIX, p. 139); unsuitable weekdays on 17 of 29 days (Kalaprakasika XXIX, p. 140)."
+   },
+   {
+    "activity": "Move into a new home",
+    "shown": "Wed 30 Dec",
+    "why": "Uttara Phalguni star (best) · dark Saptami · Wednesday · Moon favourable for you. Kalaprakasika XXVI, p. 131."
+   },
+   {
+    "activity": "Start building a house",
+    "shown": "Wed 30 Dec",
+    "why": "Uttara Phalguni star (best) · dark Saptami · Wednesday · Moon favourable for you. Kalaprakasika XXV, p. 120."
+   },
+   {
+    "activity": "Buy land or property",
+    "shown": "Wed 30 Dec",
+    "why": "Uttara Phalguni star (best) · dark Saptami · Wednesday · Moon favourable for you. Kalaprakasika XXI, p. 112."
+   },
+   {
+    "activity": "Buy a vehicle (modern reading)",
+    "shown": "Thu 31 Dec",
+    "why": "Hasta star (best) · dark Aastami · Thursday · Moon favourable for you. Kalaprakasika XXVII, p. 136."
+   }
+  ],
+  "Sagittarius": [
+   {
+    "activity": "Travel",
+    "shown": "No clear day",
+    "why": "Main blockers: Mercury combust (too close to the Sun) all month (Kalaprakasika XXIX, p. 139); unsuitable weekdays on 17 of 29 days (Kalaprakasika XXIX, p. 140)."
+   },
+   {
+    "activity": "Move into a new home",
+    "shown": "Sat 12 Dec",
+    "why": "Uttara Ashadha star (best) · bright Tritiya · Saturday · Moon favourable for you. Kalaprakasika XXVI, p. 131."
+   },
+   {
+    "activity": "Start building a house",
+    "shown": "Sat 12 Dec",
+    "why": "Uttara Ashadha star (best) · bright Tritiya · Saturday · Moon favourable for you. Kalaprakasika XXV, p. 120."
+   },
+   {
+    "activity": "Buy land or property",
+    "shown": "Sat 12 Dec",
+    "why": "Uttara Ashadha star (best) · bright Tritiya · Saturday · Moon favourable for you. Kalaprakasika XXI, p. 112."
+   },
+   {
+    "activity": "Buy a vehicle (modern reading)",
+    "shown": "Fri 25 Dec · Thu 31 Dec",
+    "why": "Punarvasu star (best) · dark Ditiya · Friday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXVII, p. 136."
+   }
+  ],
+  "Capricorn": [
+   {
+    "activity": "Travel",
+    "shown": "No clear day",
+    "why": "Main blockers: Mercury combust (too close to the Sun) all month (Kalaprakasika XXIX, p. 139); unsuitable weekdays on 17 of 29 days (Kalaprakasika XXIX, p. 140)."
+   },
+   {
+    "activity": "Move into a new home",
+    "shown": "Fri 25 Dec · Wed 30 Dec",
+    "why": "Punarvasu star (best) · dark Ditiya · Friday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXVI, p. 131."
+   },
+   {
+    "activity": "Start building a house",
+    "shown": "Sat 12 Dec · Fri 25 Dec",
+    "why": "Uttara Ashadha star (best) · bright Tritiya · Saturday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXV, p. 120."
+   },
+   {
+    "activity": "Buy land or property",
+    "shown": "Sat 12 Dec · Wed 30 Dec",
+    "why": "Uttara Ashadha star (best) · bright Tritiya · Saturday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXI, p. 112."
+   },
+   {
+    "activity": "Buy a vehicle (modern reading)",
+    "shown": "Fri 25 Dec · Thu 31 Dec",
+    "why": "Punarvasu star (best) · dark Ditiya · Friday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXVII, p. 136."
+   }
+  ],
+  "Aquarius": [
+   {
+    "activity": "Travel",
+    "shown": "No clear day",
+    "why": "Main blockers: Mercury combust (too close to the Sun) all month (Kalaprakasika XXIX, p. 139); unsuitable weekdays on 17 of 29 days (Kalaprakasika XXIX, p. 140)."
+   },
+   {
+    "activity": "Move into a new home",
+    "shown": "Sat 12 Dec",
+    "why": "Uttara Ashadha star (best) · bright Tritiya · Saturday · Moon favourable for you. Kalaprakasika XXVI, p. 131."
+   },
+   {
+    "activity": "Start building a house",
+    "shown": "Sat 12 Dec",
+    "why": "Uttara Ashadha star (best) · bright Tritiya · Saturday · Moon favourable for you. Kalaprakasika XXV, p. 120."
+   },
+   {
+    "activity": "Buy land or property",
+    "shown": "Sat 12 Dec",
+    "why": "Uttara Ashadha star (best) · bright Tritiya · Saturday · Moon favourable for you. Kalaprakasika XXI, p. 112."
+   },
+   {
+    "activity": "Buy a vehicle (modern reading)",
+    "shown": "Fri 25 Dec",
+    "why": "Punarvasu star (best) · dark Ditiya · Friday. The day rules are met, but the Moon is weak for your sign (Phaladeepika 26.2). Kalaprakasika XXVII, p. 136."
+   }
+  ],
+  "Pisces": [
+   {
+    "activity": "Travel",
+    "shown": "No clear day",
+    "why": "Main blockers: Mercury combust (too close to the Sun) all month (Kalaprakasika XXIX, p. 139); unsuitable weekdays on 17 of 29 days (Kalaprakasika XXIX, p. 140)."
+   },
+   {
+    "activity": "Move into a new home",
+    "shown": "Wed 30 Dec · Sat 12 Dec",
+    "why": "Uttara Phalguni star (best) · dark Saptami · Wednesday · Moon favourable for you. Kalaprakasika XXVI, p. 131."
+   },
+   {
+    "activity": "Start building a house",
+    "shown": "Sat 12 Dec · Wed 30 Dec",
+    "why": "Uttara Ashadha star (best) · bright Tritiya · Saturday · Moon favourable for you. Kalaprakasika XXV, p. 120."
+   },
+   {
+    "activity": "Buy land or property",
+    "shown": "Sat 12 Dec · Wed 30 Dec",
+    "why": "Uttara Ashadha star (best) · bright Tritiya · Saturday · Moon favourable for you. Kalaprakasika XXI, p. 112."
+   },
+   {
+    "activity": "Buy a vehicle (modern reading)",
+    "shown": "Thu 31 Dec",
+    "why": "Hasta star (best) · dark Aastami · Thursday · Moon favourable for you. Kalaprakasika XXVII, p. 136."
+   }
+  ]
+ }
+}

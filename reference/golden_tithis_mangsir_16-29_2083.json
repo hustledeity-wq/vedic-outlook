@@ -1,0 +1,131 @@
+{
+ "note": "Tithi at Kathmandu sunrise for Mangsir 16-29, 2083 BS. All 14 matched the owner's printed Nepali patro (checked 6 Dec 2026). Any new calculation must reproduce these exactly.",
+ "days": [
+  {
+   "date": "2026-12-02",
+   "bs": [
+    "Mangsir",
+    16
+   ],
+   "paksha": "Krishna",
+   "tithi": "Nawami"
+  },
+  {
+   "date": "2026-12-03",
+   "bs": [
+    "Mangsir",
+    17
+   ],
+   "paksha": "Krishna",
+   "tithi": "Dashami"
+  },
+  {
+   "date": "2026-12-04",
+   "bs": [
+    "Mangsir",
+    18
+   ],
+   "paksha": "Krishna",
+   "tithi": "Ekadashi"
+  },
+  {
+   "date": "2026-12-05",
+   "bs": [
+    "Mangsir",
+    19
+   ],
+   "paksha": "Krishna",
+   "tithi": "Dwadashi"
+  },
+  {
+   "date": "2026-12-06",
+   "bs": [
+    "Mangsir",
+    20
+   ],
+   "paksha": "Krishna",
+   "tithi": "Trayodashi"
+  },
+  {
+   "date": "2026-12-07",
+   "bs": [
+    "Mangsir",
+    21
+   ],
+   "paksha": "Krishna",
+   "tithi": "Chaturdashi"
+  },
+  {
+   "date": "2026-12-08",
+   "bs": [
+    "Mangsir",
+    22
+   ],
+   "paksha": "Krishna",
+   "tithi": "Aaunshi"
+  },
+  {
+   "date": "2026-12-09",
+   "bs": [
+    "Mangsir",
+    23
+   ],
+   "paksha": "Shukla",
+   "tithi": "Pratipada"
+  },
+  {
+   "date": "2026-12-10",
+   "bs": [
+    "Mangsir",
+    24
+   ],
+   "paksha": "Shukla",
+   "tithi": "Pratipada"
+  },
+  {
+   "date": "2026-12-11",
+   "bs": [
+    "Mangsir",
+    25
+   ],
+   "paksha": "Shukla",
+   "tithi": "Ditiya"
+  },
+  {
+   "date": "2026-12-12",
+   "bs": [
+    "Mangsir",
+    26
+   ],
+   "paksha": "Shukla",
+   "tithi": "Tritiya"
+  },
+  {
+   "date": "2026-12-13",
+   "bs": [
+    "Mangsir",
+    27
+   ],
+   "paksha": "Shukla",
+   "tithi": "Chaturthi"
+  },
+  {
+   "date": "2026-12-14",
+   "bs": [
+    "Mangsir",
+    28
+   ],
+   "paksha": "Shukla",
+   "tithi": "Panchami"
+  },
+  {
+   "date": "2026-12-15",
+   "bs": [
+    "Mangsir",
+    29
+   ],
+   "paksha": "Shukla",
+   "tithi": "Sasthi"
+  }
+ ]
+}

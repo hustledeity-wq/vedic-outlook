@@ -1,0 +1,920 @@
+[
+{
+"date": "2026-12-02",
+"dow": "Wed",
+"bs": [
+"Mangsir",
+16
+],
+"sunrise": "06:38",
+"sunset": "17:08",
+"rahukaal": "11:53\u201313:12",
+"tithi": 24,
+"tithiName": "Nawami",
+"paksha": "Krishna",
+"nak": 10,
+"ayan": 24.2331,
+"lon": {
+"Sun": 225.61,
+"Moon": 145.26,
+"Mercury": 209.32,
+"Venus": 184.36,
+"Mars": 128.08,
+"Jupiter": 122.59,
+"Saturn": 343.77,
+"Rahu": 300.19,
+"Ketu": 120.19
+}
+},
+{
+"date": "2026-12-03",
+"dow": "Thu",
+"bs": [
+"Mangsir",
+17
+],
+"sunrise": "06:38",
+"sunset": "17:08",
+"rahukaal": "13:12\u201314:31",
+"tithi": 25,
+"tithiName": "Dashami",
+"paksha": "Krishna",
+"nak": 11,
+"ayan": 24.2332,
+"lon": {
+"Sun": 226.62,
+"Moon": 158.38,
+"Mercury": 210.8,
+"Venus": 184.95,
+"Mars": 128.44,
+"Jupiter": 122.63,
+"Saturn": 343.75,
+"Rahu": 300.14,
+"Ketu": 120.14
+}
+},
+{
+"date": "2026-12-04",
+"dow": "Fri",
+"bs": [
+"Mangsir",
+18
+],
+"sunrise": "06:39",
+"sunset": "17:08",
+"rahukaal": "10:35\u201311:54",
+"tithi": 26,
+"tithiName": "Ekadashi",
+"paksha": "Krishna",
+"nak": 12,
+"ayan": 24.2332,
+"lon": {
+"Sun": 227.64,
+"Moon": 171.22,
+"Mercury": 212.28,
+"Venus": 185.57,
+"Mars": 128.8,
+"Jupiter": 122.66,
+"Saturn": 343.74,
+"Rahu": 300.09,
+"Ketu": 120.09
+}
+},
+{
+"date": "2026-12-05",
+"dow": "Sat",
+"bs": [
+"Mangsir",
+19
+],
+"sunrise": "06:40",
+"sunset": "17:08",
+"rahukaal": "09:17\u201310:36",
+"tithi": 27,
+"tithiName": "Dwadashi",
+"paksha": "Krishna",
+"nak": 13,
+"ayan": 24.2332,
+"lon": {
+"Sun": 228.65,
+"Moon": 183.85,
+"Mercury": 213.78,
+"Venus": 186.21,
+"Mars": 129.15,
+"Jupiter": 122.68,
+"Saturn": 343.73,
+"Rahu": 300.04,
+"Ketu": 120.04
+}
+},
+{
+"date": "2026-12-06",
+"dow": "Sun",
+"bs": [
+"Mangsir",
+20
+],
+"sunrise": "06:41",
+"sunset": "17:09",
+"rahukaal": "15:50\u201317:09",
+"tithi": 28,
+"tithiName": "Trayodashi",
+"paksha": "Krishna",
+"nak": 14,
+"ayan": 24.2333,
+"lon": {
+"Sun": 229.67,
+"Moon": 196.29,
+"Mercury": 215.28,
+"Venus": 186.87,
+"Mars": 129.49,
+"Jupiter": 122.71,
+"Saturn": 343.72,
+"Rahu": 299.98,
+"Ketu": 119.98
+}
+},
+{
+"date": "2026-12-07",
+"dow": "Mon",
+"bs": [
+"Mangsir",
+21
+],
+"sunrise": "06:41",
+"sunset": "17:09",
+"rahukaal": "08:00\u201309:18",
+"tithi": 29,
+"tithiName": "Chaturdashi",
+"paksha": "Krishna",
+"nak": 15,
+"ayan": 24.2333,
+"lon": {
+"Sun": 230.68,
+"Moon": 208.58,
+"Mercury": 216.8,
+"Venus": 187.56,
+"Mars": 129.83,
+"Jupiter": 122.73,
+"Saturn": 343.71,
+"Rahu": 299.93,
+"Ketu": 119.93
+}
+},
+{
+"date": "2026-12-08",
+"dow": "Tue",
+"bs": [
+"Mangsir",
+22
+],
+"sunrise": "06:42",
+"sunset": "17:09",
+"rahukaal": "14:32\u201315:50",
+"tithi": 30,
+"tithiName": "Aaunshi",
+"paksha": "Krishna",
+"nak": 16,
+"ayan": 24.2333,
+"lon": {
+"Sun": 231.7,
+"Moon": 220.73,
+"Mercury": 218.32,
+"Venus": 188.26,
+"Mars": 130.16,
+"Jupiter": 122.75,
+"Saturn": 343.7,
+"Rahu": 299.88,
+"Ketu": 119.88
+}
+},
+{
+"date": "2026-12-09",
+"dow": "Wed",
+"bs": [
+"Mangsir",
+23
+],
+"sunrise": "06:43",
+"sunset": "17:09",
+"rahukaal": "11:56\u201313:14",
+"tithi": 1,
+"tithiName": "Pratipada",
+"paksha": "Shukla",
+"nak": 17,
+"ayan": 24.2334,
+"lon": {
+"Sun": 232.71,
+"Moon": 232.76,
+"Mercury": 219.84,
+"Venus": 188.98,
+"Mars": 130.48,
+"Jupiter": 122.76,
+"Saturn": 343.7,
+"Rahu": 299.82,
+"Ketu": 119.82
+}
+},
+{
+"date": "2026-12-10",
+"dow": "Thu",
+"bs": [
+"Mangsir",
+24
+],
+"sunrise": "06:43",
+"sunset": "17:09",
+"rahukaal": "13:15\u201314:33",
+"tithi": 1,
+"tithiName": "Pratipada",
+"paksha": "Shukla",
+"nak": 18,
+"ayan": 24.2334,
+"lon": {
+"Sun": 233.73,
+"Moon": 244.69,
+"Mercury": 221.37,
+"Venus": 189.71,
+"Mars": 130.8,
+"Jupiter": 122.77,
+"Saturn": 343.7,
+"Rahu": 299.77,
+"Ketu": 119.77
+}
+},
+{
+"date": "2026-12-11",
+"dow": "Fri",
+"bs": [
+"Mangsir",
+25
+],
+"sunrise": "06:44",
+"sunset": "17:09",
+"rahukaal": "10:39\u201311:57",
+"tithi": 2,
+"tithiName": "Ditiya",
+"paksha": "Shukla",
+"nak": 19,
+"ayan": 24.2335,
+"lon": {
+"Sun": 234.75,
+"Moon": 256.54,
+"Mercury": 222.9,
+"Venus": 190.47,
+"Mars": 131.1,
+"Jupiter": 122.78,
+"Saturn": 343.69,
+"Rahu": 299.72,
+"Ketu": 119.72
+}
+},
+{
+"date": "2026-12-12",
+"dow": "Sat",
+"bs": [
+"Mangsir",
+26
+],
+"sunrise": "06:45",
+"sunset": "17:10",
+"rahukaal": "09:21\u201310:39",
+"tithi": 3,
+"tithiName": "Tritiya",
+"paksha": "Shukla",
+"nak": 20,
+"ayan": 24.2335,
+"lon": {
+"Sun": 235.77,
+"Moon": 268.35,
+"Mercury": 224.44,
+"Venus": 191.24,
+"Mars": 131.41,
+"Jupiter": 122.79,
+"Saturn": 343.7,
+"Rahu": 299.66,
+"Ketu": 119.66
+}
+},
+{
+"date": "2026-12-13",
+"dow": "Sun",
+"bs": [
+"Mangsir",
+27
+],
+"sunrise": "06:45",
+"sunset": "17:10",
+"rahukaal": "15:52\u201317:10",
+"tithi": 4,
+"tithiName": "Chaturthi",
+"paksha": "Shukla",
+"nak": 21,
+"ayan": 24.2335,
+"lon": {
+"Sun": 236.78,
+"Moon": 280.15,
+"Mercury": 225.97,
+"Venus": 192.03,
+"Mars": 131.7,
+"Jupiter": 122.79,
+"Saturn": 343.7,
+"Rahu": 299.61,
+"Ketu": 119.61
+}
+},
+{
+"date": "2026-12-14",
+"dow": "Mon",
+"bs": [
+"Mangsir",
+28
+],
+"sunrise": "06:46",
+"sunset": "17:10",
+"rahukaal": "08:04\u201309:22",
+"tithi": 5,
+"tithiName": "Panchami",
+"paksha": "Shukla",
+"nak": 21,
+"ayan": 24.2336,
+"lon": {
+"Sun": 237.8,
+"Moon": 292.0,
+"Mercury": 227.51,
+"Venus": 192.83,
+"Mars": 131.99,
+"Jupiter": 122.79,
+"Saturn": 343.7,
+"Rahu": 299.56,
+"Ketu": 119.56
+}
+},
+{
+"date": "2026-12-15",
+"dow": "Tue",
+"bs": [
+"Mangsir",
+29
+],
+"sunrise": "06:47",
+"sunset": "17:11",
+"rahukaal": "14:35\u201315:53",
+"tithi": 6,
+"tithiName": "Sasthi",
+"paksha": "Shukla",
+"nak": 22,
+"ayan": 24.2336,
+"lon": {
+"Sun": 238.82,
+"Moon": 303.97,
+"Mercury": 229.06,
+"Venus": 193.64,
+"Mars": 132.26,
+"Jupiter": 122.78,
+"Saturn": 343.71,
+"Rahu": 299.51,
+"Ketu": 119.51
+}
+},
+{
+"date": "2026-12-16",
+"dow": "Wed",
+"bs": [
+"Poush",
+1
+],
+"sunrise": "06:47",
+"sunset": "17:11",
+"rahukaal": "11:59\u201313:17",
+"tithi": 7,
+"tithiName": "Saptami",
+"paksha": "Shukla",
+"nak": 23,
+"ayan": 24.2337,
+"lon": {
+"Sun": 239.84,
+"Moon": 316.14,
+"Mercury": 230.6,
+"Venus": 194.47,
+"Mars": 132.53,
+"Jupiter": 122.77,
+"Saturn": 343.72,
+"Rahu": 299.45,
+"Ketu": 119.45
+}
+},
+{
+"date": "2026-12-17",
+"dow": "Thu",
+"bs": [
+"Poush",
+2
+],
+"sunrise": "06:48",
+"sunset": "17:11",
+"rahukaal": "13:18\u201314:36",
+"tithi": 8,
+"tithiName": "Aastami",
+"paksha": "Shukla",
+"nak": 24,
+"ayan": 24.2337,
+"lon": {
+"Sun": 240.85,
+"Moon": 328.59,
+"Mercury": 232.15,
+"Venus": 195.32,
+"Mars": 132.8,
+"Jupiter": 122.76,
+"Saturn": 343.73,
+"Rahu": 299.4,
+"Ketu": 119.4
+}
+},
+{
+"date": "2026-12-18",
+"dow": "Fri",
+"bs": [
+"Poush",
+3
+],
+"sunrise": "06:48",
+"sunset": "17:12",
+"rahukaal": "10:42\u201312:00",
+"tithi": 9,
+"tithiName": "Nawami",
+"paksha": "Shukla",
+"nak": 25,
+"ayan": 24.2337,
+"lon": {
+"Sun": 241.87,
+"Moon": 341.41,
+"Mercury": 233.7,
+"Venus": 196.17,
+"Mars": 133.05,
+"Jupiter": 122.75,
+"Saturn": 343.74,
+"Rahu": 299.35,
+"Ketu": 119.35
+}
+},
+{
+"date": "2026-12-19",
+"dow": "Sat",
+"bs": [
+"Poush",
+4
+],
+"sunrise": "06:49",
+"sunset": "17:12",
+"rahukaal": "09:25\u201310:43",
+"tithi": 10,
+"tithiName": "Dashami",
+"paksha": "Shukla",
+"nak": 26,
+"ayan": 24.2338,
+"lon": {
+"Sun": 242.89,
+"Moon": 354.67,
+"Mercury": 235.26,
+"Venus": 197.04,
+"Mars": 133.3,
+"Jupiter": 122.73,
+"Saturn": 343.75,
+"Rahu": 299.29,
+"Ketu": 119.29
+}
+},
+{
+"date": "2026-12-20",
+"dow": "Sun",
+"bs": [
+"Poush",
+5
+],
+"sunrise": "06:49",
+"sunset": "17:13",
+"rahukaal": "15:55\u201317:13",
+"tithi": 11,
+"tithiName": "Ekadashi",
+"paksha": "Shukla",
+"nak": 0,
+"ayan": 24.2338,
+"lon": {
+"Sun": 243.91,
+"Moon": 8.43,
+"Mercury": 236.81,
+"Venus": 197.93,
+"Mars": 133.53,
+"Jupiter": 122.71,
+"Saturn": 343.77,
+"Rahu": 299.24,
+"Ketu": 119.24
+}
+},
+{
+"date": "2026-12-21",
+"dow": "Mon",
+"bs": [
+"Poush",
+6
+],
+"sunrise": "06:50",
+"sunset": "17:13",
+"rahukaal": "08:08\u201309:26",
+"tithi": 12,
+"tithiName": "Dwadashi",
+"paksha": "Shukla",
+"nak": 1,
+"ayan": 24.2338,
+"lon": {
+"Sun": 244.93,
+"Moon": 22.68,
+"Mercury": 238.37,
+"Venus": 198.82,
+"Mars": 133.76,
+"Jupiter": 122.68,
+"Saturn": 343.79,
+"Rahu": 299.19,
+"Ketu": 119.19
+}
+},
+{
+"date": "2026-12-22",
+"dow": "Tue",
+"bs": [
+"Poush",
+7
+],
+"sunrise": "06:51",
+"sunset": "17:14",
+"rahukaal": "14:38\u201315:56",
+"tithi": 13,
+"tithiName": "Trayodashi",
+"paksha": "Shukla",
+"nak": 2,
+"ayan": 24.2339,
+"lon": {
+"Sun": 245.94,
+"Moon": 37.4,
+"Mercury": 239.93,
+"Venus": 199.72,
+"Mars": 133.98,
+"Jupiter": 122.66,
+"Saturn": 343.81,
+"Rahu": 299.13,
+"Ketu": 119.13
+}
+},
+{
+"date": "2026-12-23",
+"dow": "Wed",
+"bs": [
+"Poush",
+8
+],
+"sunrise": "06:51",
+"sunset": "17:14",
+"rahukaal": "12:03\u201313:21",
+"tithi": 14,
+"tithiName": "Chaturdashi",
+"paksha": "Shukla",
+"nak": 3,
+"ayan": 24.2339,
+"lon": {
+"Sun": 246.96,
+"Moon": 52.48,
+"Mercury": 241.49,
+"Venus": 200.64,
+"Mars": 134.19,
+"Jupiter": 122.62,
+"Saturn": 343.83,
+"Rahu": 299.08,
+"Ketu": 119.08
+}
+},
+{
+"date": "2026-12-24",
+"dow": "Thu",
+"bs": [
+"Poush",
+9
+],
+"sunrise": "06:51",
+"sunset": "17:15",
+"rahukaal": "13:21\u201314:39",
+"tithi": 15,
+"tithiName": "Purnima",
+"paksha": "Shukla",
+"nak": 5,
+"ayan": 24.234,
+"lon": {
+"Sun": 247.98,
+"Moon": 67.76,
+"Mercury": 243.06,
+"Venus": 201.56,
+"Mars": 134.39,
+"Jupiter": 122.59,
+"Saturn": 343.85,
+"Rahu": 299.03,
+"Ketu": 119.03
+}
+},
+{
+"date": "2026-12-25",
+"dow": "Fri",
+"bs": [
+"Poush",
+10
+],
+"sunrise": "06:52",
+"sunset": "17:15",
+"rahukaal": "10:46\u201312:04",
+"tithi": 17,
+"tithiName": "Ditiya",
+"paksha": "Krishna",
+"nak": 6,
+"ayan": 24.234,
+"lon": {
+"Sun": 249.0,
+"Moon": 83.07,
+"Mercury": 244.63,
+"Venus": 202.5,
+"Mars": 134.58,
+"Jupiter": 122.55,
+"Saturn": 343.87,
+"Rahu": 298.98,
+"Ketu": 118.98
+}
+},
+{
+"date": "2026-12-26",
+"dow": "Sat",
+"bs": [
+"Poush",
+11
+],
+"sunrise": "06:52",
+"sunset": "17:16",
+"rahukaal": "09:28\u201310:46",
+"tithi": 18,
+"tithiName": "Tritiya",
+"paksha": "Krishna",
+"nak": 7,
+"ayan": 24.234,
+"lon": {
+"Sun": 250.02,
+"Moon": 98.22,
+"Mercury": 246.21,
+"Venus": 203.44,
+"Mars": 134.76,
+"Jupiter": 122.51,
+"Saturn": 343.9,
+"Rahu": 298.92,
+"Ketu": 118.92
+}
+},
+{
+"date": "2026-12-27",
+"dow": "Sun",
+"bs": [
+"Poush",
+12
+],
+"sunrise": "06:53",
+"sunset": "17:17",
+"rahukaal": "15:59\u201317:17",
+"tithi": 19,
+"tithiName": "Chaturthi",
+"paksha": "Krishna",
+"nak": 8,
+"ayan": 24.2341,
+"lon": {
+"Sun": 251.04,
+"Moon": 113.06,
+"Mercury": 247.78,
+"Venus": 204.4,
+"Mars": 134.94,
+"Jupiter": 122.47,
+"Saturn": 343.93,
+"Rahu": 298.87,
+"Ketu": 118.87
+}
+},
+{
+"date": "2026-12-28",
+"dow": "Mon",
+"bs": [
+"Poush",
+13
+],
+"sunrise": "06:53",
+"sunset": "17:17",
+"rahukaal": "08:11\u201309:29",
+"tithi": 20,
+"tithiName": "Panchami",
+"paksha": "Krishna",
+"nak": 9,
+"ayan": 24.2341,
+"lon": {
+"Sun": 252.06,
+"Moon": 127.5,
+"Mercury": 249.37,
+"Venus": 205.36,
+"Mars": 135.1,
+"Jupiter": 122.42,
+"Saturn": 343.96,
+"Rahu": 298.82,
+"Ketu": 118.82
+}
+},
+{
+"date": "2026-12-29",
+"dow": "Tue",
+"bs": [
+"Poush",
+14
+],
+"sunrise": "06:53",
+"sunset": "17:18",
+"rahukaal": "14:42\u201316:00",
+"tithi": 21,
+"tithiName": "Sasthi",
+"paksha": "Krishna",
+"nak": 10,
+"ayan": 24.2342,
+"lon": {
+"Sun": 253.07,
+"Moon": 141.49,
+"Mercury": 250.95,
+"Venus": 206.33,
+"Mars": 135.25,
+"Jupiter": 122.37,
+"Saturn": 343.99,
+"Rahu": 298.76,
+"Ketu": 118.76
+}
+},
+{
+"date": "2026-12-30",
+"dow": "Wed",
+"bs": [
+"Poush",
+15
+],
+"sunrise": "06:54",
+"sunset": "17:18",
+"rahukaal": "12:06\u201313:24",
+"tithi": 22,
+"tithiName": "Saptami",
+"paksha": "Krishna",
+"nak": 11,
+"ayan": 24.2342,
+"lon": {
+"Sun": 254.09,
+"Moon": 155.04,
+"Mercury": 252.54,
+"Venus": 207.32,
+"Mars": 135.39,
+"Jupiter": 122.32,
+"Saturn": 344.02,
+"Rahu": 298.71,
+"Ketu": 118.71
+}
+},
+{
+"date": "2026-12-31",
+"dow": "Thu",
+"bs": [
+"Poush",
+16
+],
+"sunrise": "06:54",
+"sunset": "17:19",
+"rahukaal": "13:25\u201314:43",
+"tithi": 23,
+"tithiName": "Aastami",
+"paksha": "Krishna",
+"nak": 12,
+"ayan": 24.2342,
+"lon": {
+"Sun": 255.11,
+"Moon": 168.19,
+"Mercury": 254.14,
+"Venus": 208.3,
+"Mars": 135.52,
+"Jupiter": 122.26,
+"Saturn": 344.06,
+"Rahu": 298.66,
+"Ketu": 118.66
+}
+},
+{
+"date": "2027-01-01",
+"dow": "Fri",
+"bs": [
+"Poush",
+17
+],
+"sunrise": "06:54",
+"sunset": "17:20",
+"rahukaal": "10:49\u201312:07",
+"tithi": 24,
+"tithiName": "Nawami",
+"paksha": "Krishna",
+"nak": 13,
+"ayan": 24.2343,
+"lon": {
+"Sun": 256.13,
+"Moon": 180.99,
+"Mercury": 255.74,
+"Venus": 209.3,
+"Mars": 135.64,
+"Jupiter": 122.2,
+"Saturn": 344.1,
+"Rahu": 298.6,
+"Ketu": 118.6
+}
+},
+{
+"date": "2027-01-02",
+"dow": "Sat",
+"bs": [
+"Poush",
+18
+],
+"sunrise": "06:55",
+"sunset": "17:20",
+"rahukaal": "09:31\u201310:49",
+"tithi": 25,
+"tithiName": "Dashami",
+"paksha": "Krishna",
+"nak": 14,
+"ayan": 24.2343,
+"lon": {
+"Sun": 257.15,
+"Moon": 193.49,
+"Mercury": 257.35,
+"Venus": 210.31,
+"Mars": 135.75,
+"Jupiter": 122.14,
+"Saturn": 344.14,
+"Rahu": 298.55,
+"Ketu": 118.55
+}
+},
+{
+"date": "2027-01-03",
+"dow": "Sun",
+"bs": [
+"Poush",
+19
+],
+"sunrise": "06:55",
+"sunset": "17:21",
+"rahukaal": "16:03\u201317:21",
+"tithi": 26,
+"tithiName": "Ekadashi",
+"paksha": "Krishna",
+"nak": 15,
+"ayan": 24.2343,
+"lon": {
+"Sun": 258.17,
+"Moon": 205.77,
+"Mercury": 258.96,
+"Venus": 211.32,
+"Mars": 135.84,
+"Jupiter": 122.07,
+"Saturn": 344.18,
+"Rahu": 298.5,
+"Ketu": 118.5
+}
+},
+{
+"date": "2027-01-04",
+"dow": "Mon",
+"bs": [
+"Poush",
+20
+],
+"sunrise": "06:55",
+"sunset": "17:22",
+"rahukaal": "08:13\u201309:32",
+"tithi": 27,
+"tithiName": "Dwadashi",
+"paksha": "Krishna",
+"nak": 16,
+"ayan": 24.2344,
+"lon": {
+"Sun": 259.19,
+"Moon": 217.88,
+"Mercury": 260.58,
+"Venus": 212.33,
+"Mars": 135.93,
+"Jupiter": 122.01,
+"Saturn": 344.22,
+"Rahu": 298.45,
+"Ketu": 118.45
+}
+}
+]
