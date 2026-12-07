@@ -242,7 +242,7 @@ Each rule has:
 | 1 | Rulebook | ✅ v1: *Phaladeepika* ch. 26, 1 and 15 (153 rows, decisions applied 6 Dec). ✅ *Kalaprakasika* activity rules (35 rows; OUR-07 and OUR-08 confirmed by the owner 6 Dec) |
 | 1c | Layout | ✅ Tabs chosen 6 Dec (Today · 30 days · Activities · How it works); the kundali is visible on opening. Details in section 8 |
 | 2 | Setup | ✅ Fork opened in VS Code; the clock runs locally |
-| 3 | Calculations and tests | Sidereal positions, panchang, gochara, muhurta, plus the validation in section 7 |
+| 3 | Calculations and tests | **In progress: see `docs/phase3-plan.md` (one step per session).** Sidereal positions, panchang, gochara, muhurta, plus the validation in section 7 |
 | 4 | Dashboard UI | Built from the design concept |
 | 5 | Verify and polish | All checks pass, wording reviewed, calm mode works |
 
