@@ -145,7 +145,7 @@ Each rule has:
 ## 6. Calculations
 
 - **Engine:** reuse the clock's Moshier ephemeris (the clock's wheel drawing itself is replaced by the kundali) (`ephemeris-1.2.1.bundle.js`). It gives tropical (Western) positions. To get sidereal (Vedic) positions, **subtract the Lahiri ayanamsa** (about 24.24° in late 2026).
-- **The nine grahas:** Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu (the Moon's ascending node) and Ketu (Rahu + 180°). Mean or true node: decide during the rulebook phase and record the choice here.
+- **The nine grahas:** Sun, Moon, Mars, Mercury, Jupiter, Venus, Saturn, Rahu (the Moon's ascending node) and Ketu (Rahu + 180°). **Mean node** (decided; rulebook row OUR-03).
 - **Bikram Sambat (BS) dates:** BS month lengths change from year to year and can't be calculated with a formula. Use a maintained lookup table or library, and test it against a Nepali patro. Example: Mangsir 2083 has 29 days, Mangsir 20 = 6 Dec 2026, and Poush 1 = 16 Dec 2026.
 - **Panchang:**
   - Tithi = (Moon − Sun) ÷ 12°, **taken at sunrise** (this is how a patro labels the day; one tithi can cover two sunrises, and another can be skipped)
@@ -178,7 +178,7 @@ Each rule has:
 4. **Golden examples:** a few dates worked out by hand, saved as automated tests. The first set has already passed in the concept: tithi at sunrise (Lahiri, Kathmandu) for **Mangsir 16–29, 2083 = 2–15 Dec 2026**: Nawami, Dashami, Ekadashi, Dwadashi, Trayodashi, Chaturdashi, Aaunshi, Pratipada, Pratipada, Ditiya, Tritiya, Chaturthi, Panchami, Sasthi. All 14 matched the owner's Nepali patro. Sade Sati for Aries in 2083 agrees with Hamro Patro's yearly rashifal.
 5. **Activity windows (passed 6 Dec):**
    - Yoga, karana, tithi, nakshatra and BS date at sunrise on 6, 7, 12, 25, 30 and 31 Dec match independent almanacs (vedicmarga.com, reckoned for Kathmandu at sunrise; drik panchang sites for Delhi). Sunrise is within 1 minute.
-   - The windows for all 12 signs × 5 activities (60 answers) were computed twice, by the app's JavaScript and by a separate Python script (`scripts/check_activities.py`). They agree 60/60. Keep both as an automated test.
+   - The windows for all 12 signs × 5 activities (60 answers) were computed twice, by the app's JavaScript and by a separate Python script (`reference/check_activities.py`). They agree 60/60. Keep both as an automated test.
 6. **Can't be validated:** whether a reading comes true. The app never claims to predict.
 
 ---
@@ -227,7 +227,7 @@ Each rule has:
 
 - **Base:** the owner's fork `hustledeity-wq/vedic-outlook` (github.com/hustledeity-wq/vedic-outlook) of **`mmarquez76/AstrologyClock`** (the author's account was formerly `mtaylor76`, as the README's clone line still shows). Licensed **GPL-2.0**. Keep the licence file and credit the original author. The default branch is **master**.
 - **The fork is public:** anyone can read what is saved there. Never commit personal data (birth details, addresses) or the book PDFs. The PDFs stay on the owner's computer only.
-- **Repo layout so far:** `CLAUDE.md` (this brief) at the top level; `data/rules.json` (transit rules) and `data/activity_rules.json` (activity rules), the app's rulebook. The original clock files are unchanged.
+- **Repo layout so far:** `CLAUDE.md` (this brief) at the top level; `data/rules.json` (transit rules) and `data/activity_rules.json` (activity rules), the app's rulebook; `reference/` (hand-checked answer key for the tests, with its own README; don't edit). The original clock files are unchanged.
   - Fine for personal use. If the app is ever published, our code must also be shared under the GPL.
 - **Fonts:** Fondamento is OFL, so it's OK to commit. The Avalors font was dropped (personal-use licence only), so don't add it.
 - Never commit secrets or keys.
@@ -240,8 +240,8 @@ Each rule has:
 |---|---|---|
 | 0 | Scope | This file ✅ |
 | 1 | Rulebook | ✅ v1: *Phaladeepika* ch. 26, 1 and 15 (153 rows, decisions applied 6 Dec). ✅ *Kalaprakasika* activity rules (35 rows; OUR-07 and OUR-08 confirmed by the owner 6 Dec) |
-| 1c | Layout | Owner chose **tabs** (Today · 30 days · Activities · How it works); the kundali must be visible on opening. Plan first, owner approves |
-| 2 | Setup | Fork the repo, open it in VS Code, run the clock locally |
+| 1c | Layout | ✅ Tabs chosen 6 Dec (Today · 30 days · Activities · How it works); the kundali is visible on opening. Details in section 8 |
+| 2 | Setup | ✅ Fork opened in VS Code; the clock runs locally |
 | 3 | Calculations and tests | Sidereal positions, panchang, gochara, muhurta, plus the validation in section 7 |
 | 4 | Dashboard UI | Built from the design concept |
 | 5 | Verify and polish | All checks pass, wording reviewed, calm mode works |
