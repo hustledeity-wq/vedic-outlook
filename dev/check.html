@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Check page (temporary)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; margin: 2rem auto; max-width: 60rem; padding: 0 1rem; color: #111; background: #fff; }
+  h1 { font-size: 1.5rem; margin-bottom: 0.25rem; }
+  table { border-collapse: collapse; margin: 0.5rem 0 1.5rem; }
+  th, td { border: 1px solid #888; padding: 0.35rem 0.75rem; text-align: left; }
+  th { background: #eee; }
+  td.num { font-family: ui-monospace, Menlo, monospace; text-align: right; }
+  .ne { font-family: "Noto Serif Devanagari", serif; }
+  .note { background: #fff7d6; border: 1px solid #c9a800; padding: 0.75rem 1rem; }
+  label { font-weight: 600; }
+  input { font-size: 16px; padding: 0.2rem 0.4rem; }
+</style>
+</head>
+<body>
+<h1>Check page (temporary)</h1>
+<p>This plain page shows the values the app calculates, so you can compare them with Drik Panchang. It will be deleted in Phase 4.</p>
+
+<p><label for="day">Date (Kathmandu):</label> <input type="date" id="day"></p>
+
+<div id="out">
+  <p class="note">If nothing appears here, the page was opened by double-clicking. Start the local server in the project folder with <code>python3 -m http.server</code>, then open <code>http://localhost:8000/dev/check.html</code>.</p>
+</div>
+
+<!-- The planet engine must load first, as a plain script, exactly as the clock loads it. -->
+<script src="../ephemeris-1.2.1.bundle.js"></script>
+<script type="module">
+  import { siderealPositions, GRAHAS } from "../src/astro.js";
+  import { dayTimings, localDateString, formatTime } from "../src/sun.js";
+  import { SIGNS } from "../src/names.js";
+
+  const input = document.getElementById("day");
+  const out = document.getElementById("out");
+
+  function dm(deg) {
+    let d = Math.floor(deg);
+    let m = Math.round((deg - d) * 60);
+    if (m === 60) { d += 1; m = 0; }
+    return `${d}°${String(m).padStart(2, "0")}′`;
+  }
+
+  function show(dateStr) {
+    const t = dayTimings(dateStr);
+    const p = siderealPositions(t.sunrise);
+    const rows = GRAHAS.map((name) => {
+      const g = p.planets[name];
+      const s = SIGNS[g.sign];
+      return `<tr>
+        <td>${name}</td>
+        <td><span class="ne">${s.ne}</span> · ${s.en}</td>
+        <td class="num">${dm(g.degInSign)}</td>
+        <td class="num">${g.lon.toFixed(2)}°</td>
+        <td class="num">${g.speed.toFixed(3)}</td>
+        <td>${g.retro ? "Yes" : "No"}</td>
+      </tr>`;
+    }).join("");
+
+    out.innerHTML = `
+      <h2>Timings for ${dateStr} (${t.dow})</h2>
+      <table>
+        <tr><th>Sunrise</th><td class="num">${t.text.sunrise}</td></tr>
+        <tr><th>Sunset</th><td class="num">${t.text.sunset}</td></tr>
+        <tr><th>Rahu Kaal</th><td class="num">${t.text.rahukaal}</td></tr>
+      </table>
+
+      <h2>Planets at sunrise (${t.text.sunrise} Kathmandu time)</h2>
+      <p>Sidereal, Lahiri ayanamsa ${p.ayanamsa.toFixed(4)}° (${dm(p.ayanamsa)}). Rahu is the mean node; Ketu is opposite it.</p>
+      <table>
+        <tr><th>Planet</th><th>Sign</th><th>Degree in sign</th><th>Longitude</th><th>Speed (° per day)</th><th>Retrograde</th></tr>
+        ${rows}
+      </table>
+
+      <div class="note">
+        <p><strong>How to compare with Drik Panchang:</strong> set the city to Kathmandu and the ayanamsa to Lahiri. On its planetary positions page, set the time to the sunrise time above.</p>
+        <p>Signs should match exactly. Degrees should agree to within a minute or two of arc (the Moon moves fastest, so it differs most).
+        Drik Panchang may show the <strong>true</strong> node for Rahu and Ketu by default. We use the <strong>mean</strong> node, so Rahu and Ketu can differ there by up to about 1.5°.</p>
+      </div>`;
+  }
+
+  input.value = localDateString();
+  input.addEventListener("change", () => input.value && show(input.value));
+  try {
+    show(input.value);
+  } catch (err) {
+    out.innerHTML = `<p class="note">Something went wrong: ${err.message}</p>`;
+  }
+</script>
+</body>
+</html>

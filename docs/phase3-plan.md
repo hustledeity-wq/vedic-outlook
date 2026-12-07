@@ -5,7 +5,7 @@ Approved by the owner on 7 Dec 2026. **Each step is one fresh Claude session.** 
 ## Progress
 
 - [x] **Step 0:** CLAUDE.md housekeeping (phases 1c and 2 marked done). Commit `1e122db`.
-- [ ] **Step 1:** Planet positions and sunrise
+- [x] **Step 1:** Planet positions and sunrise. 71 tests pass (`npm test`). See "Step 1 results" below.
 - [ ] **Step 2:** Panchang and the Nepali (BS) date
 - [ ] **Step 3:** Reading the rulebook, and transits (gochara)
 - [ ] **Step 4:** Activity windows (muhurta)
@@ -43,7 +43,9 @@ Automated tests then check that every answer in `reference/` is reproduced. If a
 
 ### Planet engine
 
-- Load it with `require("./ephemeris-1.2.1.bundle.js").default` in Node, or `Ephemeris.default` in the browser.
+- In the browser, load it with a plain `<script>` tag before the app's modules; it then appears as `Ephemeris.default`.
+- In Node, `require()` does **not** work, because `package.json` sets `"type": "module"` (found in Step 1). `src/astro.js` reads the file's text and runs it directly instead. The file itself is unchanged.
+- It accepts **whole seconds only** and throws an error otherwise. `src/astro.js` rounds each moment to the nearest second.
 - Months are 0-based.
 - Sun: `.sun.position.apparentLongitude`.
 - Mean node (Rahu): `.moon.orbit.meanAscendingNode.apparentLongitude`.
@@ -53,7 +55,7 @@ Automated tests then check that every answer in `reference/` is reproduced. If a
 
 - Sidereal longitude = apparent longitude − (Lahiri + nutation in longitude Δψ). The reference leaves nutation out. Without this correction, every position comes out a steady 0.0023° off.
 - Lahiri (mean) = 23.857092 + (5029.0966·T + 1.11113·T²)/3600, where T = (JD − 2451545)/36525.
-- This matches all 34 reference `ayan` values to 0.0001°.
+- This matches all 34 reference `ayan` values to 0.0001°. The reference's `ayan` is this **mean** value, without nutation (checked in Step 1), so that is the number the app reports.
 
 ### Sunrise and Rahu Kaal
 
@@ -85,6 +87,20 @@ The concept's logic must be copied word for word. It is in the "Vedic Outlook de
   - Grey: `Main blockers: … all month / on n of N days (cite); … .`
 - **Ranking:** score (highest first), then date. Show up to 2 days.
 - **Sankranti block:** use Sankranti, Vyatipata (yoga 17) and eclipses, following the rule data.
+
+## Step 1 results (7 Dec 2026)
+
+| Check | Result |
+|---|---|
+| Planet positions, 34 days × 9 grahas | All within 0.02°. The largest gap is the Moon at 0.015°; the rest are 0.008° or less, mostly the reference's own rounding to 2 decimals. |
+| Signs | 306 of 306 exact |
+| Lahiri ayanamsa | All 34 within 0.0001° |
+| Sunrise and sunset | 65 of 68 exact; 11 Dec sunset, 17 Dec sunset and 22 Dec sunrise are 1 minute off |
+| Rahu Kaal | 68 of 68 start and end times exact |
+| Weekday | 34 of 34 |
+| Retrograde flags (looked at early; tested in Step 2) | 170 of 170 match, including Saturn's station days |
+
+Not yet checked: `dev/check.html` in a real browser (the owner's check).
 
 ## Steps
 

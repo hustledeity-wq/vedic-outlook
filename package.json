@@ -1,0 +1,10 @@
+{
+  "name": "vedic-outlook",
+  "private": true,
+  "type": "module",
+  "description": "Vedic Outlook dashboard: calculations and tests (Phase 3). No dependencies.",
+  "license": "GPL-2.0",
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.js\""
+  }
+}
